@@ -1,0 +1,8 @@
+*.class
+out/
+target/
+.idea/
+.vscode/
+*.mp4
+.env
+*.xlsx
