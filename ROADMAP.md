@@ -1,371 +1,371 @@
-# Java design roadmap
+# Java設計ロードマップ
 
-Planned topics. The [index](README.md) links to available examples.
+365日分のテーマです。[目次](README.md)から公開済みの実験へ進めます。
 
-| Day | Topic |
-| --- | --- |
-| 001 | Objects and references |
-| 002 | Instance fields |
-| 003 | Methods and state |
-| 004 | Constructors |
-| 005 | Encapsulation |
-| 006 | Identity and equality |
-| 007 | Immutability |
-| 008 | Composition |
-| 009 | Interfaces |
-| 010 | Polymorphism |
-| 011 | Inheritance |
-| 012 | Abstract classes |
-| 013 | Defensive copies |
-| 014 | Exceptions |
-| 015 | Cafe checkout |
-| 016 | SRP change reasons |
-| 017 | SRP extraction |
-| 018 | SRP cohesion |
-| 019 | OCP variation |
-| 020 | OCP extension |
-| 021 | OCP limits |
-| 022 | LSP preconditions |
-| 023 | LSP postconditions |
-| 024 | LSP contracts |
-| 025 | ISP clients |
-| 026 | ISP segregation |
-| 027 | ISP tradeoffs |
-| 028 | DIP dependency direction |
-| 029 | DIP wiring |
-| 030 | SOLID design review |
-| 031 | Pattern intent |
-| 032 | Design forces |
-| 033 | Class diagrams |
-| 034 | Sequence diagrams |
-| 035 | Object diagrams |
-| 036 | Composition over inheritance |
-| 037 | Delegation |
-| 038 | Lambdas |
-| 039 | Generics |
-| 040 | Test doubles |
-| 041 | Boundary tests |
-| 042 | Refactoring safety |
-| 043 | Creational overview |
-| 044 | Structural overview |
-| 045 | Behavioral overview |
-| 046 | Singleton / Problem |
-| 047 | Singleton / Structure |
-| 048 | Singleton / Implementation |
-| 049 | Singleton / Tests |
-| 050 | Singleton / Pitfalls |
-| 051 | Singleton / Alternatives |
-| 052 | Singleton / Exercise |
-| 053 | Factory Method / Problem |
-| 054 | Factory Method / Structure |
-| 055 | Factory Method / Implementation |
-| 056 | Factory Method / Tests |
-| 057 | Factory Method / Pitfalls |
-| 058 | Factory Method / Alternatives |
-| 059 | Factory Method / Exercise |
-| 060 | Abstract Factory / Problem |
-| 061 | Abstract Factory / Structure |
-| 062 | Abstract Factory / Implementation |
-| 063 | Abstract Factory / Tests |
-| 064 | Abstract Factory / Pitfalls |
-| 065 | Abstract Factory / Alternatives |
-| 066 | Abstract Factory / Exercise |
-| 067 | Builder / Problem |
-| 068 | Builder / Structure |
-| 069 | Builder / Implementation |
-| 070 | Builder / Tests |
-| 071 | Builder / Pitfalls |
-| 072 | Builder / Alternatives |
-| 073 | Builder / Exercise |
-| 074 | Prototype / Problem |
-| 075 | Prototype / Structure |
-| 076 | Prototype / Implementation |
-| 077 | Prototype / Tests |
-| 078 | Prototype / Pitfalls |
-| 079 | Prototype / Alternatives |
-| 080 | Prototype / Exercise |
-| 081 | Adapter / Problem |
-| 082 | Adapter / Structure |
-| 083 | Adapter / Implementation |
-| 084 | Adapter / Tests |
-| 085 | Adapter / Pitfalls |
-| 086 | Adapter / Alternatives |
-| 087 | Adapter / Exercise |
-| 088 | Bridge / Problem |
-| 089 | Bridge / Structure |
-| 090 | Bridge / Implementation |
-| 091 | Bridge / Tests |
-| 092 | Bridge / Pitfalls |
-| 093 | Bridge / Alternatives |
-| 094 | Bridge / Exercise |
-| 095 | Composite / Problem |
-| 096 | Composite / Structure |
-| 097 | Composite / Implementation |
-| 098 | Composite / Tests |
-| 099 | Composite / Pitfalls |
-| 100 | Composite / Alternatives |
-| 101 | Composite / Exercise |
-| 102 | Decorator / Problem |
-| 103 | Decorator / Structure |
-| 104 | Decorator / Implementation |
-| 105 | Decorator / Tests |
-| 106 | Decorator / Pitfalls |
-| 107 | Decorator / Alternatives |
-| 108 | Decorator / Exercise |
-| 109 | Facade / Problem |
-| 110 | Facade / Structure |
-| 111 | Facade / Implementation |
-| 112 | Facade / Tests |
-| 113 | Facade / Pitfalls |
-| 114 | Facade / Alternatives |
-| 115 | Facade / Exercise |
-| 116 | Flyweight / Problem |
-| 117 | Flyweight / Structure |
-| 118 | Flyweight / Implementation |
-| 119 | Flyweight / Tests |
-| 120 | Flyweight / Pitfalls |
-| 121 | Flyweight / Alternatives |
-| 122 | Flyweight / Exercise |
-| 123 | Proxy / Problem |
-| 124 | Proxy / Structure |
-| 125 | Proxy / Implementation |
-| 126 | Proxy / Tests |
-| 127 | Proxy / Pitfalls |
-| 128 | Proxy / Alternatives |
-| 129 | Proxy / Exercise |
-| 130 | Chain of Responsibility / Problem |
-| 131 | Chain of Responsibility / Structure |
-| 132 | Chain of Responsibility / Implementation |
-| 133 | Chain of Responsibility / Tests |
-| 134 | Chain of Responsibility / Pitfalls |
-| 135 | Chain of Responsibility / Alternatives |
-| 136 | Chain of Responsibility / Exercise |
-| 137 | Command / Problem |
-| 138 | Command / Structure |
-| 139 | Command / Implementation |
-| 140 | Command / Tests |
-| 141 | Command / Pitfalls |
-| 142 | Command / Alternatives |
-| 143 | Command / Exercise |
-| 144 | Interpreter / Problem |
-| 145 | Interpreter / Structure |
-| 146 | Interpreter / Implementation |
-| 147 | Interpreter / Tests |
-| 148 | Interpreter / Pitfalls |
-| 149 | Interpreter / Alternatives |
-| 150 | Interpreter / Exercise |
-| 151 | Iterator / Problem |
-| 152 | Iterator / Structure |
-| 153 | Iterator / Implementation |
-| 154 | Iterator / Tests |
-| 155 | Iterator / Pitfalls |
-| 156 | Iterator / Alternatives |
-| 157 | Iterator / Exercise |
-| 158 | Mediator / Problem |
-| 159 | Mediator / Structure |
-| 160 | Mediator / Implementation |
-| 161 | Mediator / Tests |
-| 162 | Mediator / Pitfalls |
-| 163 | Mediator / Alternatives |
-| 164 | Mediator / Exercise |
-| 165 | Memento / Problem |
-| 166 | Memento / Structure |
-| 167 | Memento / Implementation |
-| 168 | Memento / Tests |
-| 169 | Memento / Pitfalls |
-| 170 | Memento / Alternatives |
-| 171 | Memento / Exercise |
-| 172 | Observer / Problem |
-| 173 | Observer / Structure |
-| 174 | Observer / Implementation |
-| 175 | Observer / Tests |
-| 176 | Observer / Pitfalls |
-| 177 | Observer / Alternatives |
-| 178 | Observer / Exercise |
-| 179 | State / Problem |
-| 180 | State / Structure |
-| 181 | State / Implementation |
-| 182 | State / Tests |
-| 183 | State / Pitfalls |
-| 184 | State / Alternatives |
-| 185 | State / Exercise |
-| 186 | Strategy / Problem |
-| 187 | Strategy / Structure |
-| 188 | Strategy / Implementation |
-| 189 | Strategy / Tests |
-| 190 | Strategy / Pitfalls |
-| 191 | Strategy / Alternatives |
-| 192 | Strategy / Exercise |
-| 193 | Template Method / Problem |
-| 194 | Template Method / Structure |
-| 195 | Template Method / Implementation |
-| 196 | Template Method / Tests |
-| 197 | Template Method / Pitfalls |
-| 198 | Template Method / Alternatives |
-| 199 | Template Method / Exercise |
-| 200 | Visitor / Problem |
-| 201 | Visitor / Structure |
-| 202 | Visitor / Implementation |
-| 203 | Visitor / Tests |
-| 204 | Visitor / Pitfalls |
-| 205 | Visitor / Alternatives |
-| 206 | Visitor / Exercise |
-| 207 | Information Expert |
-| 208 | Creator |
-| 209 | Controller |
-| 210 | Low Coupling |
-| 211 | High Cohesion |
-| 212 | GRASP Polymorphism |
-| 213 | Pure Fabrication |
-| 214 | Indirection |
-| 215 | Protected Variations |
-| 216 | Tell Dont Ask |
-| 217 | Law of Demeter |
-| 218 | DRY |
-| 219 | KISS |
-| 220 | YAGNI |
-| 221 | Command Query Separation |
-| 222 | Fail fast |
-| 223 | Null Object |
-| 224 | Specification |
-| 225 | Value Object |
-| 226 | Entity identity |
-| 227 | Aggregate invariants |
-| 228 | Domain Service |
-| 229 | Decision records |
-| 230 | Design review |
-| 231 | Layered architecture |
-| 232 | Layer bypass |
-| 233 | MVC |
-| 234 | MVP |
-| 235 | MVVM |
-| 236 | Ports and Adapters |
-| 237 | Inbound adapters |
-| 238 | Outbound adapters |
-| 239 | Clean Architecture |
-| 240 | Use case boundaries |
-| 241 | Onion Architecture |
-| 242 | Package by feature |
-| 243 | Modular monolith |
-| 244 | Java modules |
-| 245 | Dependency cycles |
-| 246 | Plugin architecture |
-| 247 | Pipes and Filters |
-| 248 | Event driven design |
-| 249 | Publish and subscribe |
-| 250 | CQRS basics |
-| 251 | Event sourcing basics |
-| 252 | Snapshots |
-| 253 | Architecture tests |
-| 254 | Quality attributes |
-| 255 | Architecture decision |
-| 256 | Transaction Script |
-| 257 | Domain Model |
-| 258 | Table Module |
-| 259 | Service Layer |
-| 260 | Repository |
-| 261 | Data Mapper |
-| 262 | Active Record |
-| 263 | Table Data Gateway |
-| 264 | Row Data Gateway |
-| 265 | Identity Map |
-| 266 | Unit of Work |
-| 267 | Lazy Load |
-| 268 | N plus one queries |
-| 269 | Optimistic locking |
-| 270 | Pessimistic locking |
-| 271 | Transaction boundaries |
-| 272 | DTO |
-| 273 | Assembler |
-| 274 | Remote Facade |
-| 275 | Money and rounding |
-| 276 | Time boundaries |
-| 277 | Pagination |
-| 278 | Batch processing |
-| 279 | Audit trail |
-| 280 | Enterprise case study |
-| 281 | Service boundaries |
-| 282 | Database per service |
-| 283 | API Gateway |
-| 284 | Backend for Frontend |
-| 285 | Service discovery |
-| 286 | Load balancing |
-| 287 | Timeout |
-| 288 | Retry |
-| 289 | Backoff and jitter |
-| 290 | Idempotency key |
-| 291 | Circuit Breaker |
-| 292 | Bulkhead |
-| 293 | Rate limiting |
-| 294 | Cache Aside |
-| 295 | Cache invalidation |
-| 296 | Message queue |
-| 297 | Dead letter queue |
-| 298 | Transactional outbox |
-| 299 | Idempotent consumer |
-| 300 | Saga orchestration |
-| 301 | Saga choreography |
-| 302 | Eventual consistency |
-| 303 | Ordering |
-| 304 | Tracing |
-| 305 | Failure rehearsal |
-| 306 | God Object |
-| 307 | Long Method |
-| 308 | Feature Envy |
-| 309 | Primitive Obsession |
-| 310 | Data Clumps |
-| 311 | Shotgun Surgery |
-| 312 | Divergent Change |
-| 313 | Switch statements |
-| 314 | Fragile base class |
-| 315 | Leaky abstraction |
-| 316 | Global state |
-| 317 | Temporal coupling |
-| 318 | Boolean traps |
-| 319 | Magic numbers |
-| 320 | Swallowed exceptions |
-| 321 | Overengineering |
-| 322 | Anemic model |
-| 323 | Inappropriate intimacy |
-| 324 | Strangler migration |
-| 325 | Refactoring review |
-| 326 | Generic factories |
-| 327 | Functional strategies |
-| 328 | Sealed hierarchies |
-| 329 | Immutable snapshots |
-| 330 | Thread confinement |
-| 331 | Atomic operations |
-| 332 | Concurrent maps |
-| 333 | Producer consumer |
-| 334 | Backpressure |
-| 335 | CompletableFuture |
-| 336 | Cancellation |
-| 337 | Resource lifecycle |
-| 338 | Validation pipeline |
-| 339 | Domain events |
-| 340 | Contract testing |
-| 341 | Property testing |
-| 342 | Mutation testing |
-| 343 | Performance experiments |
-| 344 | Observability |
-| 345 | Design synthesis |
-| 346 | Cafe requirements |
-| 347 | Cafe model |
-| 348 | Cafe menu |
-| 349 | Cafe extras |
-| 350 | Cafe discounts |
-| 351 | Cafe stock |
-| 352 | Cafe lifecycle |
-| 353 | Cafe payment |
-| 354 | Cafe notifications |
-| 355 | Cafe release |
-| 356 | Booking scope |
-| 357 | Booking calendar |
-| 358 | Booking search |
-| 359 | Booking storage |
-| 360 | Booking expiration |
-| 361 | Booking cancellation |
-| 362 | Booking recovery |
-| 363 | Booking release |
-| 364 | Pattern retrospective |
-| 365 | Year in review |
+| Day | 分野 | 問い |
+| --- | --- | --- |
+| 001 | OOPの基礎 | 同じクラスのコップに水を注ぐと、両方とも増える？ |
+| 002 | OOPの基礎 | 水の量はどこに保存される？ |
+| 003 | OOPの基礎 | 注ぐたびに残量を渡す必要はある？ |
+| 004 | OOPの基礎 | 空のコップと満杯のコップをどう作る？ |
+| 005 | OOPの基礎 | 残量を自由に書き換えられると何が壊れる？ |
+| 006 | OOPの基礎 | 同じ量なら同じコップ？ |
+| 007 | OOPの基礎 | 過去の計量結果をどう残す？ |
+| 008 | OOPの基礎 | コーヒーの注文は何を持つ？ |
+| 009 | OOPの基礎 | レシートの送り先を差し替えるには？ |
+| 010 | OOPの基礎 | 注文側が割引の種類を知らなくても動く？ |
+| 011 | OOPの基礎 | すべての飲み物は温められる？ |
+| 012 | OOPの基礎 | 共通の処理をどこまで親に残す？ |
+| 013 | OOPの基礎 | 渡した明細を消したら注文も消える？ |
+| 014 | OOPの基礎 | 売り切れで支払いだけ進むのを防ぐには？ |
+| 015 | OOPの基礎 | 注文から会計まで何が動いた？ |
+| 016 | SOLID原則 | 税率変更で印刷処理まで直すのはなぜ？ |
+| 017 | SOLID原則 | レシートの改行だけを変えられる？ |
+| 018 | SOLID原則 | クラスを細かくし過ぎたら？ |
+| 019 | SOLID原則 | 割引が増えるたびに会計を直す？ |
+| 020 | SOLID原則 | 既存の会計処理を変えずに学割を足せる？ |
+| 021 | SOLID原則 | 将来の変更をどこまで先読みする？ |
+| 022 | SOLID原則 | 支払い手段を替えたら少額注文が失敗する？ |
+| 023 | SOLID原則 | 返金に成功したのに残高が戻らない？ |
+| 024 | SOLID原則 | どの実装にも同じ約束を求められる？ |
+| 025 | SOLID原則 | 閲覧画面に削除権限の操作が必要？ |
+| 026 | SOLID原則 | 読み取り専用の偽物を小さくできる？ |
+| 027 | SOLID原則 | 操作ごとに型を分けると便利？ |
+| 028 | SOLID原則 | 注文処理がメール製品の型を知る必要は？ |
+| 029 | SOLID原則 | 実装はどこで選ぶ？ |
+| 030 | SOLID原則 | カフェに持ち帰り注文を追加すると何が変わる？ |
+| 031 | パターンの読み方 | パターン名を隠しても問題を説明できる？ |
+| 032 | パターンの読み方 | 柔軟性のために何が増えた？ |
+| 033 | パターンの読み方 | 矢印の向きは何を表す？ |
+| 034 | パターンの読み方 | 会計ボタンの後、誰が何を呼ぶ？ |
+| 035 | パターンの読み方 | クラス図だけで共有状態が分かる？ |
+| 036 | パターンの読み方 | トッピングの組み合わせを継承で表せる？ |
+| 037 | パターンの読み方 | 処理を任せた先で何が起きる？ |
+| 038 | パターンの読み方 | 実装が1行ならクラスが必要？ |
+| 039 | パターンの読み方 | 型の取り違えを実行前に見つけられる？ |
+| 040 | パターンの読み方 | メールを送らずに何を検証できる？ |
+| 041 | パターンの読み方 | 送料無料の境界で1円違うと？ |
+| 042 | パターンの読み方 | 設計だけ変えたとどう分かる？ |
+| 043 | パターンの読み方 | 生成の責任が散らばると何が困る？ |
+| 044 | パターンの読み方 | 既存の部品をどうつなぐ？ |
+| 045 | パターンの読み方 | 注文確定を誰に知らせる？ |
+| 046 | 生成パターン | Singleton（課題）設定を一度だけ読みたい。どこが難しい？ |
+| 047 | 生成パターン | Singleton（構造）どの役割を分ける？ |
+| 048 | 生成パターン | Singleton（実装）Javaではどう書く？ |
+| 049 | 生成パターン | Singleton（検証）動作をどう確かめる？ |
+| 050 | 生成パターン | Singleton（落とし穴）どこで破綻する？ |
+| 051 | 生成パターン | Singleton（比較）別の方法を選ぶなら？ |
+| 052 | 生成パターン | Singleton（応用）要件が変わったら？ |
+| 053 | 生成パターン | Factory Method（課題）配送手段を変えたい。どこが難しい？ |
+| 054 | 生成パターン | Factory Method（構造）どの役割を分ける？ |
+| 055 | 生成パターン | Factory Method（実装）Javaではどう書く？ |
+| 056 | 生成パターン | Factory Method（検証）動作をどう確かめる？ |
+| 057 | 生成パターン | Factory Method（落とし穴）どこで破綻する？ |
+| 058 | 生成パターン | Factory Method（比較）別の方法を選ぶなら？ |
+| 059 | 生成パターン | Factory Method（応用）要件が変わったら？ |
+| 060 | 生成パターン | Abstract Factory（課題）画面の部品を同じテーマで揃えたい。どこが難しい？ |
+| 061 | 生成パターン | Abstract Factory（構造）どの役割を分ける？ |
+| 062 | 生成パターン | Abstract Factory（実装）Javaではどう書く？ |
+| 063 | 生成パターン | Abstract Factory（検証）動作をどう確かめる？ |
+| 064 | 生成パターン | Abstract Factory（落とし穴）どこで破綻する？ |
+| 065 | 生成パターン | Abstract Factory（比較）別の方法を選ぶなら？ |
+| 066 | 生成パターン | Abstract Factory（応用）要件が変わったら？ |
+| 067 | 生成パターン | Builder（課題）注文の指定漏れを防ぎたい。どこが難しい？ |
+| 068 | 生成パターン | Builder（構造）どの役割を分ける？ |
+| 069 | 生成パターン | Builder（実装）Javaではどう書く？ |
+| 070 | 生成パターン | Builder（検証）動作をどう確かめる？ |
+| 071 | 生成パターン | Builder（落とし穴）どこで破綻する？ |
+| 072 | 生成パターン | Builder（比較）別の方法を選ぶなら？ |
+| 073 | 生成パターン | Builder（応用）要件が変わったら？ |
+| 074 | 生成パターン | Prototype（課題）既存のメニューを複製したい。どこが難しい？ |
+| 075 | 生成パターン | Prototype（構造）どの役割を分ける？ |
+| 076 | 生成パターン | Prototype（実装）Javaではどう書く？ |
+| 077 | 生成パターン | Prototype（検証）動作をどう確かめる？ |
+| 078 | 生成パターン | Prototype（落とし穴）どこで破綻する？ |
+| 079 | 生成パターン | Prototype（比較）別の方法を選ぶなら？ |
+| 080 | 生成パターン | Prototype（応用）要件が変わったら？ |
+| 081 | 構造パターン | Adapter（課題）古い温度計を使い続けたい。どこが難しい？ |
+| 082 | 構造パターン | Adapter（構造）どの役割を分ける？ |
+| 083 | 構造パターン | Adapter（実装）Javaではどう書く？ |
+| 084 | 構造パターン | Adapter（検証）動作をどう確かめる？ |
+| 085 | 構造パターン | Adapter（落とし穴）どこで破綻する？ |
+| 086 | 構造パターン | Adapter（比較）別の方法を選ぶなら？ |
+| 087 | 構造パターン | Adapter（応用）要件が変わったら？ |
+| 088 | 構造パターン | Bridge（課題）通知の種類と送信経路を別々に増やしたい。どこが難しい？ |
+| 089 | 構造パターン | Bridge（構造）どの役割を分ける？ |
+| 090 | 構造パターン | Bridge（実装）Javaではどう書く？ |
+| 091 | 構造パターン | Bridge（検証）動作をどう確かめる？ |
+| 092 | 構造パターン | Bridge（落とし穴）どこで破綻する？ |
+| 093 | 構造パターン | Bridge（比較）別の方法を選ぶなら？ |
+| 094 | 構造パターン | Bridge（応用）要件が変わったら？ |
+| 095 | 構造パターン | Composite（課題）フォルダ全体の容量を知りたい。どこが難しい？ |
+| 096 | 構造パターン | Composite（構造）どの役割を分ける？ |
+| 097 | 構造パターン | Composite（実装）Javaではどう書く？ |
+| 098 | 構造パターン | Composite（検証）動作をどう確かめる？ |
+| 099 | 構造パターン | Composite（落とし穴）どこで破綻する？ |
+| 100 | 構造パターン | Composite（比較）別の方法を選ぶなら？ |
+| 101 | 構造パターン | Composite（応用）要件が変わったら？ |
+| 102 | 構造パターン | Decorator（課題）飲み物に追加料金を重ねたい。どこが難しい？ |
+| 103 | 構造パターン | Decorator（構造）どの役割を分ける？ |
+| 104 | 構造パターン | Decorator（実装）Javaではどう書く？ |
+| 105 | 構造パターン | Decorator（検証）動作をどう確かめる？ |
+| 106 | 構造パターン | Decorator（落とし穴）どこで破綻する？ |
+| 107 | 構造パターン | Decorator（比較）別の方法を選ぶなら？ |
+| 108 | 構造パターン | Decorator（応用）要件が変わったら？ |
+| 109 | 構造パターン | Facade（課題）映画再生を一操作にしたい。どこが難しい？ |
+| 110 | 構造パターン | Facade（構造）どの役割を分ける？ |
+| 111 | 構造パターン | Facade（実装）Javaではどう書く？ |
+| 112 | 構造パターン | Facade（検証）動作をどう確かめる？ |
+| 113 | 構造パターン | Facade（落とし穴）どこで破綻する？ |
+| 114 | 構造パターン | Facade（比較）別の方法を選ぶなら？ |
+| 115 | 構造パターン | Facade（応用）要件が変わったら？ |
+| 116 | 構造パターン | Flyweight（課題）地図上の木を軽く表したい。どこが難しい？ |
+| 117 | 構造パターン | Flyweight（構造）どの役割を分ける？ |
+| 118 | 構造パターン | Flyweight（実装）Javaではどう書く？ |
+| 119 | 構造パターン | Flyweight（検証）動作をどう確かめる？ |
+| 120 | 構造パターン | Flyweight（落とし穴）どこで破綻する？ |
+| 121 | 構造パターン | Flyweight（比較）別の方法を選ぶなら？ |
+| 122 | 構造パターン | Flyweight（応用）要件が変わったら？ |
+| 123 | 構造パターン | Proxy（課題）画像を表示時まで読み込みたくない。どこが難しい？ |
+| 124 | 構造パターン | Proxy（構造）どの役割を分ける？ |
+| 125 | 構造パターン | Proxy（実装）Javaではどう書く？ |
+| 126 | 構造パターン | Proxy（検証）動作をどう確かめる？ |
+| 127 | 構造パターン | Proxy（落とし穴）どこで破綻する？ |
+| 128 | 構造パターン | Proxy（比較）別の方法を選ぶなら？ |
+| 129 | 構造パターン | Proxy（応用）要件が変わったら？ |
+| 130 | 振る舞いパターン | Chain of Responsibility（課題）問い合わせを担当先へ回したい。どこが難しい？ |
+| 131 | 振る舞いパターン | Chain of Responsibility（構造）どの役割を分ける？ |
+| 132 | 振る舞いパターン | Chain of Responsibility（実装）Javaではどう書く？ |
+| 133 | 振る舞いパターン | Chain of Responsibility（検証）動作をどう確かめる？ |
+| 134 | 振る舞いパターン | Chain of Responsibility（落とし穴）どこで破綻する？ |
+| 135 | 振る舞いパターン | Chain of Responsibility（比較）別の方法を選ぶなら？ |
+| 136 | 振る舞いパターン | Chain of Responsibility（応用）要件が変わったら？ |
+| 137 | 振る舞いパターン | Command（課題）文字入力を取り消したい。どこが難しい？ |
+| 138 | 振る舞いパターン | Command（構造）どの役割を分ける？ |
+| 139 | 振る舞いパターン | Command（実装）Javaではどう書く？ |
+| 140 | 振る舞いパターン | Command（検証）動作をどう確かめる？ |
+| 141 | 振る舞いパターン | Command（落とし穴）どこで破綻する？ |
+| 142 | 振る舞いパターン | Command（比較）別の方法を選ぶなら？ |
+| 143 | 振る舞いパターン | Command（応用）要件が変わったら？ |
+| 144 | 振る舞いパターン | Interpreter（課題）検索条件を小さな言語にしたい。どこが難しい？ |
+| 145 | 振る舞いパターン | Interpreter（構造）どの役割を分ける？ |
+| 146 | 振る舞いパターン | Interpreter（実装）Javaではどう書く？ |
+| 147 | 振る舞いパターン | Interpreter（検証）動作をどう確かめる？ |
+| 148 | 振る舞いパターン | Interpreter（落とし穴）どこで破綻する？ |
+| 149 | 振る舞いパターン | Interpreter（比較）別の方法を選ぶなら？ |
+| 150 | 振る舞いパターン | Interpreter（応用）要件が変わったら？ |
+| 151 | 振る舞いパターン | Iterator（課題）本棚の内部構造を隠して巡回したい。どこが難しい？ |
+| 152 | 振る舞いパターン | Iterator（構造）どの役割を分ける？ |
+| 153 | 振る舞いパターン | Iterator（実装）Javaではどう書く？ |
+| 154 | 振る舞いパターン | Iterator（検証）動作をどう確かめる？ |
+| 155 | 振る舞いパターン | Iterator（落とし穴）どこで破綻する？ |
+| 156 | 振る舞いパターン | Iterator（比較）別の方法を選ぶなら？ |
+| 157 | 振る舞いパターン | Iterator（応用）要件が変わったら？ |
+| 158 | 振る舞いパターン | Mediator（課題）入力フォームの連動を整理したい。どこが難しい？ |
+| 159 | 振る舞いパターン | Mediator（構造）どの役割を分ける？ |
+| 160 | 振る舞いパターン | Mediator（実装）Javaではどう書く？ |
+| 161 | 振る舞いパターン | Mediator（検証）動作をどう確かめる？ |
+| 162 | 振る舞いパターン | Mediator（落とし穴）どこで破綻する？ |
+| 163 | 振る舞いパターン | Mediator（比較）別の方法を選ぶなら？ |
+| 164 | 振る舞いパターン | Mediator（応用）要件が変わったら？ |
+| 165 | 振る舞いパターン | Memento（課題）下書きを以前の状態に戻したい。どこが難しい？ |
+| 166 | 振る舞いパターン | Memento（構造）どの役割を分ける？ |
+| 167 | 振る舞いパターン | Memento（実装）Javaではどう書く？ |
+| 168 | 振る舞いパターン | Memento（検証）動作をどう確かめる？ |
+| 169 | 振る舞いパターン | Memento（落とし穴）どこで破綻する？ |
+| 170 | 振る舞いパターン | Memento（比較）別の方法を選ぶなら？ |
+| 171 | 振る舞いパターン | Memento（応用）要件が変わったら？ |
+| 172 | 振る舞いパターン | Observer（課題）入荷を待つ人だけに知らせたい。どこが難しい？ |
+| 173 | 振る舞いパターン | Observer（構造）どの役割を分ける？ |
+| 174 | 振る舞いパターン | Observer（実装）Javaではどう書く？ |
+| 175 | 振る舞いパターン | Observer（検証）動作をどう確かめる？ |
+| 176 | 振る舞いパターン | Observer（落とし穴）どこで破綻する？ |
+| 177 | 振る舞いパターン | Observer（比較）別の方法を選ぶなら？ |
+| 178 | 振る舞いパターン | Observer（応用）要件が変わったら？ |
+| 179 | 振る舞いパターン | State（課題）発送後の注文を取り消せる？ どこが難しい？ |
+| 180 | 振る舞いパターン | State（構造）どの役割を分ける？ |
+| 181 | 振る舞いパターン | State（実装）Javaではどう書く？ |
+| 182 | 振る舞いパターン | State（検証）動作をどう確かめる？ |
+| 183 | 振る舞いパターン | State（落とし穴）どこで破綻する？ |
+| 184 | 振る舞いパターン | State（比較）別の方法を選ぶなら？ |
+| 185 | 振る舞いパターン | State（応用）要件が変わったら？ |
+| 186 | 振る舞いパターン | Strategy（課題）配送費の計算を差し替えたい。どこが難しい？ |
+| 187 | 振る舞いパターン | Strategy（構造）どの役割を分ける？ |
+| 188 | 振る舞いパターン | Strategy（実装）Javaではどう書く？ |
+| 189 | 振る舞いパターン | Strategy（検証）動作をどう確かめる？ |
+| 190 | 振る舞いパターン | Strategy（落とし穴）どこで破綻する？ |
+| 191 | 振る舞いパターン | Strategy（比較）別の方法を選ぶなら？ |
+| 192 | 振る舞いパターン | Strategy（応用）要件が変わったら？ |
+| 193 | 振る舞いパターン | Template Method（課題）取込手順を揃えたい。どこが難しい？ |
+| 194 | 振る舞いパターン | Template Method（構造）どの役割を分ける？ |
+| 195 | 振る舞いパターン | Template Method（実装）Javaではどう書く？ |
+| 196 | 振る舞いパターン | Template Method（検証）動作をどう確かめる？ |
+| 197 | 振る舞いパターン | Template Method（落とし穴）どこで破綻する？ |
+| 198 | 振る舞いパターン | Template Method（比較）別の方法を選ぶなら？ |
+| 199 | 振る舞いパターン | Template Method（応用）要件が変わったら？ |
+| 200 | 振る舞いパターン | Visitor（課題）図形に新しい処理を足したい。どこが難しい？ |
+| 201 | 振る舞いパターン | Visitor（構造）どの役割を分ける？ |
+| 202 | 振る舞いパターン | Visitor（実装）Javaではどう書く？ |
+| 203 | 振る舞いパターン | Visitor（検証）動作をどう確かめる？ |
+| 204 | 振る舞いパターン | Visitor（落とし穴）どこで破綻する？ |
+| 205 | 振る舞いパターン | Visitor（比較）別の方法を選ぶなら？ |
+| 206 | 振る舞いパターン | Visitor（応用）要件が変わったら？ |
+| 207 | GRASPと設計判断 | 注文合計を一番よく知るのは誰？ |
+| 208 | GRASPと設計判断 | 明細の生成をどこに置く？ |
+| 209 | GRASPと設計判断 | 注文ボタンから業務処理をどう呼ぶ？ |
+| 210 | GRASPと設計判断 | 在庫APIの変更はどこまで伝わる？ |
+| 211 | GRASPと設計判断 | 注文クラスから何を取り出す？ |
+| 212 | GRASPと設計判断 | 配達と店頭受取を同じ操作で扱える？ |
+| 213 | GRASPと設計判断 | 実世界にないクラスを作っていい？ |
+| 214 | GRASPと設計判断 | 直接呼ぶほうが読めるのはいつ？ |
+| 215 | GRASPと設計判断 | 変わりやすい外部仕様をどう囲う？ |
+| 216 | GRASPと設計判断 | 残量を聞いてから減らすと何が困る？ |
+| 217 | GRASPと設計判断 | 深いgetterの連鎖はどこで切る？ |
+| 218 | GRASPと設計判断 | 同じ式なら必ず共通化する？ |
+| 219 | GRASPと設計判断 | 3つの条件にルールエンジンは必要？ |
+| 220 | GRASPと設計判断 | 未使用の拡張点を消せる？ |
+| 221 | GRASPと設計判断 | 残高を読むだけで値が変わる？ |
+| 222 | GRASPと設計判断 | 壊れた注文をどこで止める？ |
+| 223 | GRASPと設計判断 | 通知しない選択肢をどう表す？ |
+| 224 | GRASPと設計判断 | クーポン条件を組み合わせられる？ |
+| 225 | GRASPと設計判断 | 金額に通貨を持たせる理由は？ |
+| 226 | GRASPと設計判断 | 住所が変わると別の顧客？ |
+| 227 | GRASPと設計判断 | 明細を外から消せると何が壊れる？ |
+| 228 | GRASPと設計判断 | 2口座にまたがる振替は誰の仕事？ |
+| 229 | GRASPと設計判断 | なぜその設計を選んだか残せる？ |
+| 230 | GRASPと設計判断 | 割引の新要件にどの原則が役立った？ |
+| 231 | アーキテクチャ | 画面からSQLまでどう分ける？ |
+| 232 | アーキテクチャ | 画面から直接保存すると何が抜ける？ |
+| 233 | アーキテクチャ | 同じモデルを2通りに見せるには？ |
+| 234 | アーキテクチャ | 画面なしで操作を試せる？ |
+| 235 | アーキテクチャ | 表示用の状態をどう保つ？ |
+| 236 | アーキテクチャ | 機器のない環境で決済を試すには？ |
+| 237 | アーキテクチャ | CLIとHTTPで注文規則を共有できる？ |
+| 238 | アーキテクチャ | 保存先をファイルに替えられる？ |
+| 239 | アーキテクチャ | ソースの依存方向と実行順は同じ？ |
+| 240 | アーキテクチャ | 外部DTOを内部に渡すと何が起こる？ |
+| 241 | アーキテクチャ | 中心のモデルだけで動く？ |
+| 242 | アーキテクチャ | 機能追加時にどのフォルダを開く？ |
+| 243 | アーキテクチャ | 一つのアプリで境界を守れる？ |
+| 244 | アーキテクチャ | 公開しない型をどう守る？ |
+| 245 | アーキテクチャ | 注文と在庫が互いを呼ぶなら？ |
+| 246 | アーキテクチャ | アプリを直さず出力形式を増やせる？ |
+| 247 | アーキテクチャ | 入力の掃除はどの順でする？ |
+| 248 | アーキテクチャ | 注文確定後に何を通知する？ |
+| 249 | アーキテクチャ | 同じ出来事を複数の処理で使える？ |
+| 250 | アーキテクチャ | 検索用データを分けると何が古くなる？ |
+| 251 | アーキテクチャ | 履歴だけから残高を戻せる？ |
+| 252 | アーキテクチャ | 履歴が長くなったらどこから再開する？ |
+| 253 | アーキテクチャ | 層の逆参照をどう発見する？ |
+| 254 | アーキテクチャ | 速さと変更しやすさをどう評価する？ |
+| 255 | アーキテクチャ | 小さな店舗に必要な構成は？ |
+| 256 | 業務アプリケーション | 簡単な返金を最短でどう書く？ |
+| 257 | 業務アプリケーション | 返金条件が増えたらどうする？ |
+| 258 | 業務アプリケーション | 表単位で扱うと何が楽？ |
+| 259 | 業務アプリケーション | 複数の操作をどこでまとめる？ |
+| 260 | 業務アプリケーション | 過去の注文をどう探す？ |
+| 261 | 業務アプリケーション | 保存形式からモデルを切り離せる？ |
+| 262 | 業務アプリケーション | 自分で保存するモデルは試しやすい？ |
+| 263 | 業務アプリケーション | 検索処理の重複をどう減らす？ |
+| 264 | 業務アプリケーション | 1行の更新をどの型が担う？ |
+| 265 | 業務アプリケーション | 同じ行を二度読むと別物になる？ |
+| 266 | 業務アプリケーション | 変更された注文だけを保存できる？ |
+| 267 | 業務アプリケーション | 明細はいつ読む？ |
+| 268 | 業務アプリケーション | 一覧が10件なら問い合わせは何回？ |
+| 269 | 業務アプリケーション | 同時編集で上書きを防げる？ |
+| 270 | 業務アプリケーション | 先に確保する方式の代償は？ |
+| 271 | 業務アプリケーション | 途中で失敗したら何を戻す？ |
+| 272 | 業務アプリケーション | 一覧で全項目を渡す必要は？ |
+| 273 | 業務アプリケーション | 変換ロジックの置き場は？ |
+| 274 | 業務アプリケーション | 通信回数をどう減らす？ |
+| 275 | 業務アプリケーション | 端数は行ごとに丸める？ |
+| 276 | 業務アプリケーション | 月末の注文はどちらの月？ |
+| 277 | 業務アプリケーション | 同額の商品を安定して並べられる？ |
+| 278 | 業務アプリケーション | 取込に失敗した行だけ直せる？ |
+| 279 | 業務アプリケーション | 注文変更の経緯を追える？ |
+| 280 | 業務アプリケーション | 二重予約を防ぐには何を組み合わせる？ |
+| 281 | 分散システム | 注文と在庫を別サービスにする理由は？ |
+| 282 | 分散システム | 別の保存先にまたがる検索はどうする？ |
+| 283 | 分散システム | アプリから何回問い合わせる？ |
+| 284 | 分散システム | スマホとPCで同じ応答が必要？ |
+| 285 | 分散システム | 接続先が変わっても動く？ |
+| 286 | 分散システム | 3つの処理先にどう振り分ける？ |
+| 287 | 分散システム | 返事をいつまで待つ？ |
+| 288 | 分散システム | どの失敗ならやり直せる？ |
+| 289 | 分散システム | 再試行が同時に集中したら？ |
+| 290 | 分散システム | 同じ注文が2回届いたら？ |
+| 291 | 分散システム | 失敗続きの相手を呼び続ける？ |
+| 292 | 分散システム | 遅い処理が他の機能まで止める？ |
+| 293 | 分散システム | 短時間に依頼が集中したら？ |
+| 294 | 分散システム | キャッシュが空なら誰が読む？ |
+| 295 | 分散システム | 価格変更後に旧価格が出るのはなぜ？ |
+| 296 | 分散システム | 受け取り後に処理が止まると？ |
+| 297 | 分散システム | 何度も失敗するメッセージはどこへ？ |
+| 298 | 分散システム | 保存できたのに通知が消える？ |
+| 299 | 分散システム | 同じイベントを再受信したら？ |
+| 300 | 分散システム | 決済失敗時に誰が在庫を戻す？ |
+| 301 | 分散システム | イベントだけで取消を伝えられる？ |
+| 302 | 分散システム | 書き込み後に古い結果が出たら？ |
+| 303 | 分散システム | 発送通知が支払い通知より先に来たら？ |
+| 304 | 分散システム | 1件の注文をどう追う？ |
+| 305 | 分散システム | 注文受付の直後に停止したら？ |
+| 306 | リファクタリング | 巨大な管理クラスをどこから分ける？ |
+| 307 | リファクタリング | 長い会計処理の区切りはどこ？ |
+| 308 | リファクタリング | 他の型のデータばかり読むのはなぜ？ |
+| 309 | リファクタリング | 電話番号と注文番号を取り違えたら？ |
+| 310 | リファクタリング | 毎回渡す住所3項目をまとめられる？ |
+| 311 | リファクタリング | 送料変更で何ファイル直した？ |
+| 312 | リファクタリング | 1クラスが頻繁に変わる理由は？ |
+| 313 | リファクタリング | 分岐を残したほうがよい時は？ |
+| 314 | リファクタリング | 親の修正で子の件数が倍になった？ |
+| 315 | リファクタリング | 保存先の例外を画面が知っている？ |
+| 316 | リファクタリング | テストの順番で値が変わるのはなぜ？ |
+| 317 | リファクタリング | 初期化を呼び忘れると？ |
+| 318 | リファクタリング | trueが2つ並ぶと意味が分かる？ |
+| 319 | リファクタリング | 30は日数、それとも秒数？ |
+| 320 | リファクタリング | 取込に失敗したのに成功になる？ |
+| 321 | リファクタリング | 1種類の出力に工場が3つ必要？ |
+| 322 | リファクタリング | 規則がサービスに散らばっていない？ |
+| 323 | リファクタリング | 内部リストを共有すると何が起きる？ |
+| 324 | リファクタリング | 古い計算を少しずつ置き換えられる？ |
+| 325 | リファクタリング | 変更で振る舞いが変わっていない？ |
+| 326 | 応用実装 | 型ごとの生成を安全に登録できる？ |
+| 327 | 応用実装 | ラムダを組み合わせて料金を計算できる？ |
+| 328 | 応用実装 | 注文結果の種類を限定できる？ |
+| 329 | 応用実装 | 読み取り中に値が変わらないようにするには？ |
+| 330 | 応用実装 | 共有しない設計で競合を減らせる？ |
+| 331 | 応用実装 | 同時更新で件数が消える？ |
+| 332 | 応用実装 | 同じキーの計算を共有できる？ |
+| 333 | 応用実装 | 作る速さが処理速度を超えたら？ |
+| 334 | 応用実装 | 受け取れる分だけ要求できる？ |
+| 335 | 応用実装 | 独立した2つの結果をどう結ぶ？ |
+| 336 | 応用実装 | キャンセル後も処理が動く？ |
+| 337 | 応用実装 | 途中で失敗してもファイルは閉じる？ |
+| 338 | 応用実装 | 入力ミスを一度に表示できる？ |
+| 339 | 応用実装 | 注文確定前に通知していない？ |
+| 340 | 応用実装 | 保存実装を替えても同じ意味になる？ |
+| 341 | 応用実装 | 具体例だけで見落とす入力は？ |
+| 342 | 応用実装 | テストは境界の誤りに気づく？ |
+| 343 | 応用実装 | 速くなったと言える条件は？ |
+| 344 | 応用実装 | 失敗率の分母は何件？ |
+| 345 | 応用実装 | 複数のパターンは本当に必要？ |
+| 346 | 総合制作 | カフェの注文をどこまで扱う？ |
+| 347 | 総合制作 | 1杯の注文をどう表す？ |
+| 348 | 総合制作 | 季節限定の飲み物をどう作る？ |
+| 349 | 総合制作 | 追加料金はどこまで重ねられる？ |
+| 350 | 総合制作 | クーポンを適用する順番は？ |
+| 351 | 総合制作 | 最後の1杯を確保できる？ |
+| 352 | 総合制作 | 調理開始後にキャンセルできる？ |
+| 353 | 総合制作 | 決済応答が戻らない場合は？ |
+| 354 | 総合制作 | 注文完了をどう伝える？ |
+| 355 | 総合制作 | 誰でも注文例を再現できる？ |
+| 356 | 総合制作 | 予約とカフェで共通なのは何？ |
+| 357 | 総合制作 | 隣り合う予約は重なる？ |
+| 358 | 総合制作 | 空席条件を柔軟に変えられる？ |
+| 359 | 総合制作 | 同じ席に同時予約が来たら？ |
+| 360 | 総合制作 | 仮予約はいつ切れる？ |
+| 361 | 総合制作 | 取消を2回受け付けても大丈夫？ |
+| 362 | 総合制作 | 予約成立後の通知失敗をどう直す？ |
+| 363 | 総合制作 | 予約の全経路を再現できる？ |
+| 364 | 総合制作 | 23種類から何を選び、何を見送った？ |
+| 365 | 総合制作 | 最初のコップを今ならどう設計する？ |

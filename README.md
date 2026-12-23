@@ -1,15 +1,15 @@
-# Java Design Notes
+# Java設計ノート 365日
 
-365 small experiments in software design. Each entry starts with a prediction, runs a Java example and asks what would change under a different constraint.
+ソフトウェア設計を365日、小さな実験で学ぶ記録です。各回は「予想する → Javaで実行する → 条件を変えたらどうなるか考える」の順で進みます。
 
-[Annual roadmap](ROADMAP.md) · [Day 001 — Objects and references](days/day-001/README.md)
+[年間ロードマップ](ROADMAP.md) · [Day 001 — オブジェクトと参照](days/day-001/README.md)
 
-## Running an experiment
+## 実験の実行方法
 
-Use JDK 17 or later. Open a day folder and follow its README. Each example has its own build directory. The accompanying visuals and narration are in Japanese. The explanations, test output and source code are in English.
+JDK 17以降を使います。各日のフォルダを開き、そのREADMEの手順に従ってください。説明、図解、動画、実行結果はすべて日本語です。コードの識別子とコマンドだけ英語表記です。
 
-## Index
+## 目次
 
-| Day | Experiment | What to check |
+| Day | 実験 | 確認すること |
 | --- | --- | --- |
-| [001](days/day-001/) | Objects and references | Two objects, three references |
+| [001](days/day-001/) | オブジェクトと参照 | オブジェクトは2つ、参照は3つ |
