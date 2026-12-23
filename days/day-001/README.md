@@ -1,45 +1,45 @@
-# Day 001 — Objects and references
+# Day 001 — オブジェクトと参照
 
-If two cups come from one class, does pouring into one change the other?
+同じクラスから作ったコップが2つあるとき、片方に注ぐと、もう片方も増えるでしょうか？
 
-## Predict
+## 予想する
 
-Start with two empty objects, `a` and `b`. Pour 150 mL into `a`. Assign `Cup c = a;` and pour another 50 mL through `c`. Predict the readings before you run the program.
+空のコップを2つ作り、`a` に150 mL注ぎます。次に `Cup c = a;` と代入して、`c` から50 mL追加します。実行する前に、3つの値を予想してください。
 
-![Two distinct cups start empty. A reaches 150 mL. C refers to the same cup as A, so both read 200 mL while B stays empty.](media/day-001-ja.jpg)
+![別々のコップAとB。Aは150 mLになり、CはAと同じコップを指すため、AもCも200 mL、Bは0 mLのまま。](media/day-001-ja.jpg)
 
-[Animated walkthrough](media/day-001-ja.webp) · [Java source](Demo.java)
+[アニメーションで見る](media/day-001-ja.webp) · [Javaのソースコード](Demo.java)
 
-## Run
+## 実行する
 
-From this directory with JDK 17 or later, run the following commands.
+このフォルダで、JDK 17以降を使って次を実行します。
 
 ```sh
-javac --release 17 -d out Demo.java
+javac --release 17 -encoding UTF-8 -d out Demo.java
 java -cp out Demo
 ```
 
-Expected output from the example
+実行結果
 
 ```text
 A=150 mL, B=0 mL
 A=200 mL, B=0 mL, C=200 mL
-All checks passed.
+すべての確認に合格しました。
 ```
 
-## Why the values differ
+## なぜ値が違うのか
 
-Each call to `new Cup()` creates a distinct object with its own `ml` field. Assignment copies a reference value. It does not copy the underlying object. Both `a` and `c` refer to the first cup. Adding their readings would count the same water twice. The total across the two cups is 200 mL.
+`new Cup()` を呼ぶたびに、自分の `ml` フィールドを持つ別のオブジェクトが生まれます。代入でコピーされるのは参照の値であって、オブジェクトそのものではありません。`a` と `c` は同じコップを指しています。2つの値を足すと、同じ水を2回数えることになります。コップ全体の水は200 mLです。
 
-## Boundaries and trade-offs
+## 境界とトレードオフ
 
-Zero and negative additions must throw `IllegalArgumentException` and leave the volume unchanged. The example checks this explicitly. It does not model a maximum cup capacity. Shared mutable state is useful when both callers should see changes. An independent measurement needs a snapshot instead.
+0以下を注ごうとすると `IllegalArgumentException` を投げ、量は変わりません。この実験ではそのことも確認しています。コップの容量上限は扱っていません。両方の呼び出し側が変更を見たいときは、共有される状態が便利です。独立した測定値がほしいときは、代わりにスナップショットが必要です。
 
-## Try it
+## 試してみる
 
-Replace `Cup c = a;` with `Cup c = new Cup();`. Predict which check will fail. Update the check to expect separate objects holding 150, 0 and 50 mL respectively.
+`Cup c = a;` を `Cup c = new Cup();` に変えてください。どの確認が失敗するか予想し、別々のオブジェクトが150、0、50 mLを持つ形に確認を書き換えてみましょう。
 
-## Sources
+## 参考資料
 
-- [Dev.java on objects and classes](https://dev.java/learn/language/oop/classes/)
-- [Java Language Specification 17, section 4.3.1 on objects and references](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.3.1)
+- [Dev.java — オブジェクトとクラス](https://dev.java/learn/language/oop/classes/)
+- [Java言語仕様17 第4.3.1節 — オブジェクトと参照](https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.3.1)

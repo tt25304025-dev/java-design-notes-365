@@ -5,13 +5,13 @@ public final class Demo {
         int amount() { return ml; }
 
         void pour(int added) {
-            if (added <= 0) throw new IllegalArgumentException("Expected positive volume");
+            if (added <= 0) throw new IllegalArgumentException("注ぐ量は正の値でなければなりません");
             ml = Math.addExact(ml, added);
         }
     }
 
     static void check(boolean ok) {
-        if (!ok) throw new AssertionError("Unexpected cup state");
+        if (!ok) throw new AssertionError("コップの状態が予想と違います");
     }
 
     public static void main(String[] args) {
@@ -30,11 +30,11 @@ public final class Demo {
         for (int invalid : new int[]{0, -1}) {
             try {
                 a.pour(invalid);
-                throw new AssertionError("Invalid pour accepted");
+                throw new AssertionError("無効な追加が受け付けられてしまいました");
             } catch (IllegalArgumentException expected) {
                 check(a.amount() == 200);
             }
         }
-        System.out.println("All checks passed.");
+        System.out.println("すべての確認に合格しました。");
     }
 }
