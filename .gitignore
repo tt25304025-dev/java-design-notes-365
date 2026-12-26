@@ -2,7 +2,7 @@
 out/
 target/
 .idea/
-.vscode/
 *.mp4
-.env
 *.xlsx
+config.bat
+node_modules
