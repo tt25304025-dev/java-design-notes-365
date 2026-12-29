@@ -2,7 +2,7 @@
 
 ソフトウェア設計を365日、小さな実験で学ぶ記録です。各回は「予想する → Javaで実行する → 条件を変えたらどうなるか考える」の順で進みます。
 
-[年間ロードマップ](ROADMAP.md) · [Day 001 — オブジェクトと参照](days/day-001/README.md) · [Day 002 — インスタンスフィールド](days/day-002/README.md) · [Day 003 — メソッドと状態](days/day-003/README.md) · [Day 004 — コンストラクタ](days/day-004/README.md) · [Day 005 — カプセル化](days/day-005/README.md) · [Day 006 — 同一性と等価性](days/day-006/README.md)
+[年間ロードマップ](ROADMAP.md) · [Day 001 — オブジェクトと参照](days/day-001/README.md) · [Day 002 — インスタンスフィールド](days/day-002/README.md) · [Day 003 — メソッドと状態](days/day-003/README.md) · [Day 004 — コンストラクタ](days/day-004/README.md) · [Day 005 — カプセル化](days/day-005/README.md) · [Day 006 — 同一性と等価性](days/day-006/README.md) · [Day 007 — 不変性](days/day-007/README.md)
 
 ## 実験の実行方法
 
@@ -18,3 +18,4 @@ JDK 17以降を使います。各日のフォルダを開き、そのREADMEの�
 | [004](days/day-004/) | コンストラクタ | 容量300 mL、301 mLは生まれない |
 | [005](days/day-005/) | カプセル化 | privateは200 mL不変、publicは999 / -50 mL |
 | [006](days/day-006/) | 同一性と等価性 | 同じ150 mLでも別のコップ、Volumeは値で等しい |
+| [007](days/day-007/) | 不変性 | 150 mLに50 mL足すと新しい200 mL、元の150 mLは不変 |
