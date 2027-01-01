@@ -2,7 +2,7 @@
 
 ソフトウェア設計を365日、小さな実験で学ぶ記録です。各回は「予想する → Javaで実行する → 条件を変えたらどうなるか考える」の順で進みます。
 
-[年間ロードマップ](ROADMAP.md) · [Day 001 — オブジェクトと参照](days/day-001/README.md) · [Day 002 — インスタンスフィールド](days/day-002/README.md) · [Day 003 — メソッドと状態](days/day-003/README.md) · [Day 004 — コンストラクタ](days/day-004/README.md) · [Day 005 — カプセル化](days/day-005/README.md) · [Day 006 — 同一性と等価性](days/day-006/README.md) · [Day 007 — 不変性](days/day-007/README.md) · [Day 008 — 合成](days/day-008/README.md) · [Day 009 — インターフェース](days/day-009/README.md)
+[年間ロードマップ](ROADMAP.md) · [Day 001 — オブジェクトと参照](days/day-001/README.md) · [Day 002 — インスタンスフィールド](days/day-002/README.md) · [Day 003 — メソッドと状態](days/day-003/README.md) · [Day 004 — コンストラクタ](days/day-004/README.md) · [Day 005 — カプセル化](days/day-005/README.md) · [Day 006 — 同一性と等価性](days/day-006/README.md) · [Day 007 — 不変性](days/day-007/README.md) · [Day 008 — 合成](days/day-008/README.md) · [Day 009 — インターフェース](days/day-009/README.md) · [Day 010 — ポリモーフィズム](days/day-010/README.md)
 
 ## 実験の実行方法
 
@@ -21,3 +21,4 @@ JDK 17以降を使います。各日のフォルダを開き、そのREADMEの�
 | [007](days/day-007/) | 不変性 | 150 mLに50 mL足すと新しい200 mL、元の150 mLは不変 |
 | [008](days/day-008/) | 合成 | 注文は明細2件を持ち、合計1280円 |
 | [009](days/day-009/) | インターフェース | 送り先を替えても同じ合計1280円が届く |
+| [010](days/day-010/) | ポリモーフィズム | 同じ1000円でも900円と800円、注文側は同じ1行 |
